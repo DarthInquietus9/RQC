@@ -1,0 +1,3764 @@
+[
+  {
+    "circuit_id": "single_4simplex__sparse_loop__preserving",
+    "triangulation_name": "single_4simplex",
+    "configuration_name": "sparse_loop",
+    "momentum_mode": "preserving",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "single_4simplex__sparse_loop__preserving",
+      "triangulation_name": "single_4simplex",
+      "configuration_name": "sparse_loop",
+      "momentum_mode": "preserving",
+      "is_closed_loop": true,
+      "num_gates": 3,
+      "unique_gates_1e4": 3,
+      "mean_pairwise_frob_dist": 0.7713955154229951,
+      "mean_commutator_norm": 0.3019374538409722,
+      "max_commutator_norm": 0.6596436114649875,
+      "loop_holonomy_deviation_from_I": 1.0839080458912764,
+      "final_prob_0": 0.5305102613455683,
+      "final_prob_1": 0.4694897386544317,
+      "total_momentum_shift": 0.0
+    },
+    "total_unitary_real": [
+      [
+        0.7062858370130387,
+        -0.6851740265394215
+      ],
+      [
+        0.6851740265394215,
+        0.7062858370130387
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.1779622931420013,
+        0.005127573518531122
+      ],
+      [
+        0.005127573518531112,
+        0.17796229314200127
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.865587030532407,
+            -0.3215087577189943
+          ],
+          [
+            0.32150875771899434,
+            0.8655870305324068
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.36436670952111117,
+            -0.12094673322102321
+          ],
+          [
+            -0.12094673322102317,
+            0.3643667095211111
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.8749845863429995,
+            -0.40305972398793066
+          ],
+          [
+            0.4030597239879306,
+            0.8749845863429996
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.08999352040893493,
+            0.25267765798611846
+          ],
+          [
+            0.25267765798611846,
+            -0.08999352040893496
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.994980923472913,
+            0.0406518561273505
+          ],
+          [
+            -0.040651856127350526,
+            0.9949809234729129
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.09139768697573687,
+            -0.0026175052771559063
+          ],
+          [
+            -0.0026175052771559453,
+            0.09139768697573684
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "single_4simplex__sparse_loop__changing",
+    "triangulation_name": "single_4simplex",
+    "configuration_name": "sparse_loop",
+    "momentum_mode": "changing",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "single_4simplex__sparse_loop__changing",
+      "triangulation_name": "single_4simplex",
+      "configuration_name": "sparse_loop",
+      "momentum_mode": "changing",
+      "is_closed_loop": true,
+      "num_gates": 3,
+      "unique_gates_1e4": 3,
+      "mean_pairwise_frob_dist": 0.9224397073588987,
+      "mean_commutator_norm": 0.3598181678315697,
+      "max_commutator_norm": 0.7693403960542549,
+      "loop_holonomy_deviation_from_I": 1.170875502010033,
+      "final_prob_0": 0.4581206954885813,
+      "final_prob_1": 0.5418793045114185,
+      "total_momentum_shift": 0.7013288241752225
+    },
+    "total_unitary_real": [
+      [
+        0.6572626396981882,
+        -0.7292832440884838
+      ],
+      [
+        0.7292832440884838,
+        0.6572626396981882
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.16163699435943168,
+        -0.10012619239337713
+      ],
+      [
+        -0.10012619239337713,
+        0.16163699435943168
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "gate_su2_real": [
+          [
+            0.8389743972418602,
+            -0.41349165358431517
+          ],
+          [
+            0.41349165358431517,
+            0.8389743972418603
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.3505373242088706,
+            -0.047646589859623646
+          ],
+          [
+            -0.04764658985962354,
+            0.35053732420887057
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "p_out": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "gate_su2_real": [
+          [
+            0.8343547002662818,
+            -0.47855076782736755
+          ],
+          [
+            0.4785507678273677,
+            0.8343547002662816
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.17517786775778768,
+            0.21012879717743488
+          ],
+          [
+            0.21012879717743485,
+            -0.17517786775778754
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "p_out": [
+          1.306887,
+          0.902385,
+          -0.178025
+        ],
+        "gate_su2_real": [
+          [
+            0.9851691181349899,
+            0.1284582035878008
+          ],
+          [
+            -0.1284582035878008,
+            0.9851691181349898
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.06347072987375484,
+            -0.09440214538565597
+          ],
+          [
+            -0.09440214538565596,
+            0.06347072987375482
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "single_4simplex__dense_loop__preserving",
+    "triangulation_name": "single_4simplex",
+    "configuration_name": "dense_loop",
+    "momentum_mode": "preserving",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "single_4simplex__dense_loop__preserving",
+      "triangulation_name": "single_4simplex",
+      "configuration_name": "dense_loop",
+      "momentum_mode": "preserving",
+      "is_closed_loop": true,
+      "num_gates": 5,
+      "unique_gates_1e4": 5,
+      "mean_pairwise_frob_dist": 0.7701181853780916,
+      "mean_commutator_norm": 0.2799096954530551,
+      "max_commutator_norm": 0.6596436114649875,
+      "loop_holonomy_deviation_from_I": 0.925627723396915,
+      "final_prob_0": 0.618455921127499,
+      "final_prob_1": 0.38154407887250147,
+      "total_momentum_shift": 0.0
+    },
+    "total_unitary_real": [
+      [
+        0.7858033294197613,
+        -0.3834666203801244
+      ],
+      [
+        0.38346662038012436,
+        0.7858033294197615
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.031129545456318682,
+        -0.4842493468521638
+      ],
+      [
+        -0.48424934685216364,
+        0.03112954545631864
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.865587030532407,
+            -0.3215087577189943
+          ],
+          [
+            0.32150875771899434,
+            0.8655870305324068
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.36436670952111117,
+            -0.12094673322102321
+          ],
+          [
+            -0.12094673322102317,
+            0.3643667095211111
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.8749845863429995,
+            -0.40305972398793066
+          ],
+          [
+            0.4030597239879306,
+            0.8749845863429996
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.08999352040893493,
+            0.25267765798611846
+          ],
+          [
+            0.25267765798611846,
+            -0.08999352040893496
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9802430085586038,
+            -0.0793041786282394
+          ],
+          [
+            0.07930417862823949,
+            0.9802430085586032
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.1811352460222239,
+            0.004951168806098053
+          ],
+          [
+            0.0049511688060978895,
+            -0.1811352460222238
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          2,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9480471422030509,
+            0.12892111533469852
+          ],
+          [
+            -0.1289211153346985,
+            0.9480471422030511
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11614174579577552,
+            -0.2666403140280839
+          ],
+          [
+            -0.2666403140280838,
+            -0.11614174579577555
+          ]
+        ]
+      },
+      {
+        "step_idx": 4,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9611606189890952,
+            0.17937984349519803
+          ],
+          [
+            -0.17937984349519787,
+            0.9611606189890948
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.19926059434991628,
+            0.06548550825530994
+          ],
+          [
+            0.06548550825530985,
+            -0.1992605943499162
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "single_4simplex__dense_loop__changing",
+    "triangulation_name": "single_4simplex",
+    "configuration_name": "dense_loop",
+    "momentum_mode": "changing",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "single_4simplex__dense_loop__changing",
+      "triangulation_name": "single_4simplex",
+      "configuration_name": "dense_loop",
+      "momentum_mode": "changing",
+      "is_closed_loop": true,
+      "num_gates": 5,
+      "unique_gates_1e4": 5,
+      "mean_pairwise_frob_dist": 1.0151174941121888,
+      "mean_commutator_norm": 0.43072679150172266,
+      "max_commutator_norm": 0.7693403960542549,
+      "loop_holonomy_deviation_from_I": 1.0467702693861198,
+      "final_prob_0": 0.5686196779933086,
+      "final_prob_1": 0.43138032200669146,
+      "total_momentum_shift": 1.076535222294654
+    },
+    "total_unitary_real": [
+      [
+        0.7260680007823276,
+        -0.23865908247790668
+      ],
+      [
+        0.23865908247790663,
+        0.7260680007823275
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.20358029431470676,
+        -0.611900452980299
+      ],
+      [
+        -0.611900452980299,
+        0.20358029431470676
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "gate_su2_real": [
+          [
+            0.8389743972418602,
+            -0.41349165358431517
+          ],
+          [
+            0.41349165358431517,
+            0.8389743972418603
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.3505373242088706,
+            -0.047646589859623646
+          ],
+          [
+            -0.04764658985962354,
+            0.35053732420887057
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "p_out": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "gate_su2_real": [
+          [
+            0.8343547002662818,
+            -0.47855076782736755
+          ],
+          [
+            0.4785507678273677,
+            0.8343547002662816
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.17517786775778768,
+            0.21012879717743488
+          ],
+          [
+            0.21012879717743485,
+            -0.17517786775778754
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "p_out": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "gate_su2_real": [
+          [
+            0.9540670240260392,
+            -0.24349338192282266
+          ],
+          [
+            0.24349338192282244,
+            0.9540670240260393
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11007719933695906,
+            0.13546252918063817
+          ],
+          [
+            0.13546252918063797,
+            -0.11007719933695909
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          2,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "p_out": [
+          2.188678,
+          0.712156,
+          0.515421
+        ],
+        "gate_su2_real": [
+          [
+            0.7707652312062216,
+            0.43619563391507155
+          ],
+          [
+            -0.43619563391507155,
+            0.7707652312062218
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.24102749172114837,
+            -0.3969383775243466
+          ],
+          [
+            -0.3969383775243465,
+            -0.24102749172114832
+          ]
+        ]
+      },
+      {
+        "step_idx": 4,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "changing",
+        "p_in": [
+          2.188678,
+          0.712156,
+          0.515421
+        ],
+        "p_out": [
+          2.045624,
+          0.712156,
+          0.181627
+        ],
+        "gate_su2_real": [
+          [
+            0.9307350576557474,
+            0.2635018885822195
+          ],
+          [
+            -0.26350188858221957,
+            0.9307350576557478
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.24878556888037456,
+            -0.04903822877127987
+          ],
+          [
+            -0.04903822877127979,
+            -0.2487855688803747
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "single_4simplex__dense_open_chain__preserving",
+    "triangulation_name": "single_4simplex",
+    "configuration_name": "dense_open_chain",
+    "momentum_mode": "preserving",
+    "is_closed_loop": false,
+    "metrics": {
+      "circuit_id": "single_4simplex__dense_open_chain__preserving",
+      "triangulation_name": "single_4simplex",
+      "configuration_name": "dense_open_chain",
+      "momentum_mode": "preserving",
+      "is_closed_loop": false,
+      "num_gates": 4,
+      "unique_gates_1e4": 4,
+      "mean_pairwise_frob_dist": 0.8066354770574929,
+      "mean_commutator_norm": 0.3428019245762472,
+      "max_commutator_norm": 0.6596436114649875,
+      "loop_holonomy_deviation_from_I": 1.1856089982300482,
+      "final_prob_0": 0.4362215124672355,
+      "final_prob_1": 0.5637784875327646,
+      "total_momentum_shift": 0.0
+    },
+    "total_unitary_real": [
+      [
+        0.6485828258289854,
+        -0.6039835710168959
+      ],
+      [
+        0.6039835710168959,
+        0.6485828258289854
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.12474706612551437,
+        -0.44607435868299217
+      ],
+      [
+        -0.44607435868299217,
+        0.12474706612551434
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.865587030532407,
+            -0.3215087577189943
+          ],
+          [
+            0.32150875771899434,
+            0.8655870305324068
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.36436670952111117,
+            -0.12094673322102321
+          ],
+          [
+            -0.12094673322102317,
+            0.3643667095211111
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.8749845863429995,
+            -0.40305972398793066
+          ],
+          [
+            0.4030597239879306,
+            0.8749845863429996
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.08999352040893493,
+            0.25267765798611846
+          ],
+          [
+            0.25267765798611846,
+            -0.08999352040893496
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9802430085586038,
+            -0.0793041786282394
+          ],
+          [
+            0.07930417862823949,
+            0.9802430085586032
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.1811352460222239,
+            0.004951168806098053
+          ],
+          [
+            0.0049511688060978895,
+            -0.1811352460222238
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          2,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9480471422030509,
+            0.12892111533469852
+          ],
+          [
+            -0.1289211153346985,
+            0.9480471422030511
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11614174579577552,
+            -0.2666403140280839
+          ],
+          [
+            -0.2666403140280838,
+            -0.11614174579577555
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "single_4simplex__dense_open_chain__changing",
+    "triangulation_name": "single_4simplex",
+    "configuration_name": "dense_open_chain",
+    "momentum_mode": "changing",
+    "is_closed_loop": false,
+    "metrics": {
+      "circuit_id": "single_4simplex__dense_open_chain__changing",
+      "triangulation_name": "single_4simplex",
+      "configuration_name": "dense_open_chain",
+      "momentum_mode": "changing",
+      "is_closed_loop": false,
+      "num_gates": 4,
+      "unique_gates_1e4": 4,
+      "mean_pairwise_frob_dist": 1.0597558178992517,
+      "mean_commutator_norm": 0.5042948898332121,
+      "max_commutator_norm": 0.7693403960542549,
+      "loop_holonomy_deviation_from_I": 1.277108454792334,
+      "final_prob_0": 0.3896359548161728,
+      "final_prob_1": 0.6103640451838271,
+      "total_momentum_shift": 1.4132706617138135
+    },
+    "total_unitary_real": [
+      [
+        0.5922484986744844,
+        -0.5756638836741936
+      ],
+      [
+        0.5756638836741935,
+        0.5922484986744846
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.19717421391752074,
+        -0.5281809710856419
+      ],
+      [
+        -0.528180971085642,
+        0.1971742139175209
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "gate_su2_real": [
+          [
+            0.8389743972418602,
+            -0.41349165358431517
+          ],
+          [
+            0.41349165358431517,
+            0.8389743972418603
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.3505373242088706,
+            -0.047646589859623646
+          ],
+          [
+            -0.04764658985962354,
+            0.35053732420887057
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "p_out": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "gate_su2_real": [
+          [
+            0.8343547002662818,
+            -0.47855076782736755
+          ],
+          [
+            0.4785507678273677,
+            0.8343547002662816
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.17517786775778768,
+            0.21012879717743488
+          ],
+          [
+            0.21012879717743485,
+            -0.17517786775778754
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "p_out": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "gate_su2_real": [
+          [
+            0.9540670240260392,
+            -0.24349338192282266
+          ],
+          [
+            0.24349338192282244,
+            0.9540670240260393
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11007719933695906,
+            0.13546252918063817
+          ],
+          [
+            0.13546252918063797,
+            -0.11007719933695909
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          2,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "p_out": [
+          2.188678,
+          0.712156,
+          0.515421
+        ],
+        "gate_su2_real": [
+          [
+            0.7707652312062216,
+            0.43619563391507155
+          ],
+          [
+            -0.43619563391507155,
+            0.7707652312062218
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.24102749172114837,
+            -0.3969383775243466
+          ],
+          [
+            -0.3969383775243465,
+            -0.24102749172114832
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "two_simplex_chain__sparse_loop__preserving",
+    "triangulation_name": "two_simplex_chain",
+    "configuration_name": "sparse_loop",
+    "momentum_mode": "preserving",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "two_simplex_chain__sparse_loop__preserving",
+      "triangulation_name": "two_simplex_chain",
+      "configuration_name": "sparse_loop",
+      "momentum_mode": "preserving",
+      "is_closed_loop": true,
+      "num_gates": 3,
+      "unique_gates_1e4": 3,
+      "mean_pairwise_frob_dist": 0.7713955154229951,
+      "mean_commutator_norm": 0.3019374538409722,
+      "max_commutator_norm": 0.6596436114649875,
+      "loop_holonomy_deviation_from_I": 1.0839080458912764,
+      "final_prob_0": 0.5305102613455683,
+      "final_prob_1": 0.4694897386544317,
+      "total_momentum_shift": 0.0
+    },
+    "total_unitary_real": [
+      [
+        0.7062858370130387,
+        -0.6851740265394215
+      ],
+      [
+        0.6851740265394215,
+        0.7062858370130387
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.1779622931420013,
+        0.005127573518531122
+      ],
+      [
+        0.005127573518531112,
+        0.17796229314200127
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.865587030532407,
+            -0.3215087577189943
+          ],
+          [
+            0.32150875771899434,
+            0.8655870305324068
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.36436670952111117,
+            -0.12094673322102321
+          ],
+          [
+            -0.12094673322102317,
+            0.3643667095211111
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.8749845863429995,
+            -0.40305972398793066
+          ],
+          [
+            0.4030597239879306,
+            0.8749845863429996
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.08999352040893493,
+            0.25267765798611846
+          ],
+          [
+            0.25267765798611846,
+            -0.08999352040893496
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.994980923472913,
+            0.0406518561273505
+          ],
+          [
+            -0.040651856127350526,
+            0.9949809234729129
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.09139768697573687,
+            -0.0026175052771559063
+          ],
+          [
+            -0.0026175052771559453,
+            0.09139768697573684
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "two_simplex_chain__sparse_loop__changing",
+    "triangulation_name": "two_simplex_chain",
+    "configuration_name": "sparse_loop",
+    "momentum_mode": "changing",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "two_simplex_chain__sparse_loop__changing",
+      "triangulation_name": "two_simplex_chain",
+      "configuration_name": "sparse_loop",
+      "momentum_mode": "changing",
+      "is_closed_loop": true,
+      "num_gates": 3,
+      "unique_gates_1e4": 3,
+      "mean_pairwise_frob_dist": 0.9224397073588987,
+      "mean_commutator_norm": 0.3598181678315697,
+      "max_commutator_norm": 0.7693403960542549,
+      "loop_holonomy_deviation_from_I": 1.170875502010033,
+      "final_prob_0": 0.4581206954885813,
+      "final_prob_1": 0.5418793045114185,
+      "total_momentum_shift": 0.7013288241752225
+    },
+    "total_unitary_real": [
+      [
+        0.6572626396981882,
+        -0.7292832440884838
+      ],
+      [
+        0.7292832440884838,
+        0.6572626396981882
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.16163699435943168,
+        -0.10012619239337713
+      ],
+      [
+        -0.10012619239337713,
+        0.16163699435943168
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "gate_su2_real": [
+          [
+            0.8389743972418602,
+            -0.41349165358431517
+          ],
+          [
+            0.41349165358431517,
+            0.8389743972418603
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.3505373242088706,
+            -0.047646589859623646
+          ],
+          [
+            -0.04764658985962354,
+            0.35053732420887057
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "p_out": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "gate_su2_real": [
+          [
+            0.8343547002662818,
+            -0.47855076782736755
+          ],
+          [
+            0.4785507678273677,
+            0.8343547002662816
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.17517786775778768,
+            0.21012879717743488
+          ],
+          [
+            0.21012879717743485,
+            -0.17517786775778754
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "p_out": [
+          1.306887,
+          0.902385,
+          -0.178025
+        ],
+        "gate_su2_real": [
+          [
+            0.9851691181349899,
+            0.1284582035878008
+          ],
+          [
+            -0.1284582035878008,
+            0.9851691181349898
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.06347072987375484,
+            -0.09440214538565597
+          ],
+          [
+            -0.09440214538565596,
+            0.06347072987375482
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "two_simplex_chain__dense_loop__preserving",
+    "triangulation_name": "two_simplex_chain",
+    "configuration_name": "dense_loop",
+    "momentum_mode": "preserving",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "two_simplex_chain__dense_loop__preserving",
+      "triangulation_name": "two_simplex_chain",
+      "configuration_name": "dense_loop",
+      "momentum_mode": "preserving",
+      "is_closed_loop": true,
+      "num_gates": 5,
+      "unique_gates_1e4": 5,
+      "mean_pairwise_frob_dist": 0.7701181853780916,
+      "mean_commutator_norm": 0.2799096954530551,
+      "max_commutator_norm": 0.6596436114649875,
+      "loop_holonomy_deviation_from_I": 0.925627723396915,
+      "final_prob_0": 0.618455921127499,
+      "final_prob_1": 0.38154407887250147,
+      "total_momentum_shift": 0.0
+    },
+    "total_unitary_real": [
+      [
+        0.7858033294197613,
+        -0.3834666203801244
+      ],
+      [
+        0.38346662038012436,
+        0.7858033294197615
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.031129545456318682,
+        -0.4842493468521638
+      ],
+      [
+        -0.48424934685216364,
+        0.03112954545631864
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.865587030532407,
+            -0.3215087577189943
+          ],
+          [
+            0.32150875771899434,
+            0.8655870305324068
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.36436670952111117,
+            -0.12094673322102321
+          ],
+          [
+            -0.12094673322102317,
+            0.3643667095211111
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.8749845863429995,
+            -0.40305972398793066
+          ],
+          [
+            0.4030597239879306,
+            0.8749845863429996
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.08999352040893493,
+            0.25267765798611846
+          ],
+          [
+            0.25267765798611846,
+            -0.08999352040893496
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9802430085586038,
+            -0.0793041786282394
+          ],
+          [
+            0.07930417862823949,
+            0.9802430085586032
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.1811352460222239,
+            0.004951168806098053
+          ],
+          [
+            0.0049511688060978895,
+            -0.1811352460222238
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          2,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9480471422030509,
+            0.12892111533469852
+          ],
+          [
+            -0.1289211153346985,
+            0.9480471422030511
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11614174579577552,
+            -0.2666403140280839
+          ],
+          [
+            -0.2666403140280838,
+            -0.11614174579577555
+          ]
+        ]
+      },
+      {
+        "step_idx": 4,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9611606189890952,
+            0.17937984349519803
+          ],
+          [
+            -0.17937984349519787,
+            0.9611606189890948
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.19926059434991628,
+            0.06548550825530994
+          ],
+          [
+            0.06548550825530985,
+            -0.1992605943499162
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "two_simplex_chain__dense_loop__changing",
+    "triangulation_name": "two_simplex_chain",
+    "configuration_name": "dense_loop",
+    "momentum_mode": "changing",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "two_simplex_chain__dense_loop__changing",
+      "triangulation_name": "two_simplex_chain",
+      "configuration_name": "dense_loop",
+      "momentum_mode": "changing",
+      "is_closed_loop": true,
+      "num_gates": 5,
+      "unique_gates_1e4": 5,
+      "mean_pairwise_frob_dist": 1.0151174941121888,
+      "mean_commutator_norm": 0.43072679150172266,
+      "max_commutator_norm": 0.7693403960542549,
+      "loop_holonomy_deviation_from_I": 1.0467702693861198,
+      "final_prob_0": 0.5686196779933086,
+      "final_prob_1": 0.43138032200669146,
+      "total_momentum_shift": 1.076535222294654
+    },
+    "total_unitary_real": [
+      [
+        0.7260680007823276,
+        -0.23865908247790668
+      ],
+      [
+        0.23865908247790663,
+        0.7260680007823275
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.20358029431470676,
+        -0.611900452980299
+      ],
+      [
+        -0.611900452980299,
+        0.20358029431470676
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "gate_su2_real": [
+          [
+            0.8389743972418602,
+            -0.41349165358431517
+          ],
+          [
+            0.41349165358431517,
+            0.8389743972418603
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.3505373242088706,
+            -0.047646589859623646
+          ],
+          [
+            -0.04764658985962354,
+            0.35053732420887057
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "p_out": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "gate_su2_real": [
+          [
+            0.8343547002662818,
+            -0.47855076782736755
+          ],
+          [
+            0.4785507678273677,
+            0.8343547002662816
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.17517786775778768,
+            0.21012879717743488
+          ],
+          [
+            0.21012879717743485,
+            -0.17517786775778754
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "p_out": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "gate_su2_real": [
+          [
+            0.9540670240260392,
+            -0.24349338192282266
+          ],
+          [
+            0.24349338192282244,
+            0.9540670240260393
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11007719933695906,
+            0.13546252918063817
+          ],
+          [
+            0.13546252918063797,
+            -0.11007719933695909
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          2,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "p_out": [
+          2.188678,
+          0.712156,
+          0.515421
+        ],
+        "gate_su2_real": [
+          [
+            0.7707652312062216,
+            0.43619563391507155
+          ],
+          [
+            -0.43619563391507155,
+            0.7707652312062218
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.24102749172114837,
+            -0.3969383775243466
+          ],
+          [
+            -0.3969383775243465,
+            -0.24102749172114832
+          ]
+        ]
+      },
+      {
+        "step_idx": 4,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "changing",
+        "p_in": [
+          2.188678,
+          0.712156,
+          0.515421
+        ],
+        "p_out": [
+          2.045624,
+          0.712156,
+          0.181627
+        ],
+        "gate_su2_real": [
+          [
+            0.9307350576557474,
+            0.2635018885822195
+          ],
+          [
+            -0.26350188858221957,
+            0.9307350576557478
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.24878556888037456,
+            -0.04903822877127987
+          ],
+          [
+            -0.04903822877127979,
+            -0.2487855688803747
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "two_simplex_chain__dense_open_chain__preserving",
+    "triangulation_name": "two_simplex_chain",
+    "configuration_name": "dense_open_chain",
+    "momentum_mode": "preserving",
+    "is_closed_loop": false,
+    "metrics": {
+      "circuit_id": "two_simplex_chain__dense_open_chain__preserving",
+      "triangulation_name": "two_simplex_chain",
+      "configuration_name": "dense_open_chain",
+      "momentum_mode": "preserving",
+      "is_closed_loop": false,
+      "num_gates": 4,
+      "unique_gates_1e4": 4,
+      "mean_pairwise_frob_dist": 0.8066354770574929,
+      "mean_commutator_norm": 0.3428019245762472,
+      "max_commutator_norm": 0.6596436114649875,
+      "loop_holonomy_deviation_from_I": 1.1856089982300482,
+      "final_prob_0": 0.4362215124672355,
+      "final_prob_1": 0.5637784875327646,
+      "total_momentum_shift": 0.0
+    },
+    "total_unitary_real": [
+      [
+        0.6485828258289854,
+        -0.6039835710168959
+      ],
+      [
+        0.6039835710168959,
+        0.6485828258289854
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.12474706612551437,
+        -0.44607435868299217
+      ],
+      [
+        -0.44607435868299217,
+        0.12474706612551434
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.865587030532407,
+            -0.3215087577189943
+          ],
+          [
+            0.32150875771899434,
+            0.8655870305324068
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.36436670952111117,
+            -0.12094673322102321
+          ],
+          [
+            -0.12094673322102317,
+            0.3643667095211111
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.8749845863429995,
+            -0.40305972398793066
+          ],
+          [
+            0.4030597239879306,
+            0.8749845863429996
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.08999352040893493,
+            0.25267765798611846
+          ],
+          [
+            0.25267765798611846,
+            -0.08999352040893496
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9802430085586038,
+            -0.0793041786282394
+          ],
+          [
+            0.07930417862823949,
+            0.9802430085586032
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.1811352460222239,
+            0.004951168806098053
+          ],
+          [
+            0.0049511688060978895,
+            -0.1811352460222238
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          2,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9480471422030509,
+            0.12892111533469852
+          ],
+          [
+            -0.1289211153346985,
+            0.9480471422030511
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11614174579577552,
+            -0.2666403140280839
+          ],
+          [
+            -0.2666403140280838,
+            -0.11614174579577555
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "two_simplex_chain__dense_open_chain__changing",
+    "triangulation_name": "two_simplex_chain",
+    "configuration_name": "dense_open_chain",
+    "momentum_mode": "changing",
+    "is_closed_loop": false,
+    "metrics": {
+      "circuit_id": "two_simplex_chain__dense_open_chain__changing",
+      "triangulation_name": "two_simplex_chain",
+      "configuration_name": "dense_open_chain",
+      "momentum_mode": "changing",
+      "is_closed_loop": false,
+      "num_gates": 4,
+      "unique_gates_1e4": 4,
+      "mean_pairwise_frob_dist": 1.0597558178992517,
+      "mean_commutator_norm": 0.5042948898332121,
+      "max_commutator_norm": 0.7693403960542549,
+      "loop_holonomy_deviation_from_I": 1.277108454792334,
+      "final_prob_0": 0.3896359548161728,
+      "final_prob_1": 0.6103640451838271,
+      "total_momentum_shift": 1.4132706617138135
+    },
+    "total_unitary_real": [
+      [
+        0.5922484986744844,
+        -0.5756638836741936
+      ],
+      [
+        0.5756638836741935,
+        0.5922484986744846
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.19717421391752074,
+        -0.5281809710856419
+      ],
+      [
+        -0.528180971085642,
+        0.1971742139175209
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "gate_su2_real": [
+          [
+            0.8389743972418602,
+            -0.41349165358431517
+          ],
+          [
+            0.41349165358431517,
+            0.8389743972418603
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.3505373242088706,
+            -0.047646589859623646
+          ],
+          [
+            -0.04764658985962354,
+            0.35053732420887057
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "p_out": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "gate_su2_real": [
+          [
+            0.8343547002662818,
+            -0.47855076782736755
+          ],
+          [
+            0.4785507678273677,
+            0.8343547002662816
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.17517786775778768,
+            0.21012879717743488
+          ],
+          [
+            0.21012879717743485,
+            -0.17517786775778754
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "p_out": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "gate_su2_real": [
+          [
+            0.9540670240260392,
+            -0.24349338192282266
+          ],
+          [
+            0.24349338192282244,
+            0.9540670240260393
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11007719933695906,
+            0.13546252918063817
+          ],
+          [
+            0.13546252918063797,
+            -0.11007719933695909
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          2,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "p_out": [
+          2.188678,
+          0.712156,
+          0.515421
+        ],
+        "gate_su2_real": [
+          [
+            0.7707652312062216,
+            0.43619563391507155
+          ],
+          [
+            -0.43619563391507155,
+            0.7707652312062218
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.24102749172114837,
+            -0.3969383775243466
+          ],
+          [
+            -0.3969383775243465,
+            -0.24102749172114832
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "three_simplex_fan__sparse_loop__preserving",
+    "triangulation_name": "three_simplex_fan",
+    "configuration_name": "sparse_loop",
+    "momentum_mode": "preserving",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "three_simplex_fan__sparse_loop__preserving",
+      "triangulation_name": "three_simplex_fan",
+      "configuration_name": "sparse_loop",
+      "momentum_mode": "preserving",
+      "is_closed_loop": true,
+      "num_gates": 3,
+      "unique_gates_1e4": 3,
+      "mean_pairwise_frob_dist": 0.7713955154229951,
+      "mean_commutator_norm": 0.3019374538409722,
+      "max_commutator_norm": 0.6596436114649875,
+      "loop_holonomy_deviation_from_I": 1.0839080458912764,
+      "final_prob_0": 0.5305102613455683,
+      "final_prob_1": 0.4694897386544317,
+      "total_momentum_shift": 0.0
+    },
+    "total_unitary_real": [
+      [
+        0.7062858370130387,
+        -0.6851740265394215
+      ],
+      [
+        0.6851740265394215,
+        0.7062858370130387
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.1779622931420013,
+        0.005127573518531122
+      ],
+      [
+        0.005127573518531112,
+        0.17796229314200127
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.865587030532407,
+            -0.3215087577189943
+          ],
+          [
+            0.32150875771899434,
+            0.8655870305324068
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.36436670952111117,
+            -0.12094673322102321
+          ],
+          [
+            -0.12094673322102317,
+            0.3643667095211111
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.8749845863429995,
+            -0.40305972398793066
+          ],
+          [
+            0.4030597239879306,
+            0.8749845863429996
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.08999352040893493,
+            0.25267765798611846
+          ],
+          [
+            0.25267765798611846,
+            -0.08999352040893496
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 2,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.994980923472913,
+            0.0406518561273505
+          ],
+          [
+            -0.040651856127350526,
+            0.9949809234729129
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.09139768697573687,
+            -0.0026175052771559063
+          ],
+          [
+            -0.0026175052771559453,
+            0.09139768697573684
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "three_simplex_fan__sparse_loop__changing",
+    "triangulation_name": "three_simplex_fan",
+    "configuration_name": "sparse_loop",
+    "momentum_mode": "changing",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "three_simplex_fan__sparse_loop__changing",
+      "triangulation_name": "three_simplex_fan",
+      "configuration_name": "sparse_loop",
+      "momentum_mode": "changing",
+      "is_closed_loop": true,
+      "num_gates": 3,
+      "unique_gates_1e4": 3,
+      "mean_pairwise_frob_dist": 0.9224397073588987,
+      "mean_commutator_norm": 0.3598181678315697,
+      "max_commutator_norm": 0.7693403960542549,
+      "loop_holonomy_deviation_from_I": 1.170875502010033,
+      "final_prob_0": 0.4581206954885813,
+      "final_prob_1": 0.5418793045114185,
+      "total_momentum_shift": 0.7013288241752225
+    },
+    "total_unitary_real": [
+      [
+        0.6572626396981882,
+        -0.7292832440884838
+      ],
+      [
+        0.7292832440884838,
+        0.6572626396981882
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.16163699435943168,
+        -0.10012619239337713
+      ],
+      [
+        -0.10012619239337713,
+        0.16163699435943168
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "gate_su2_real": [
+          [
+            0.8389743972418602,
+            -0.41349165358431517
+          ],
+          [
+            0.41349165358431517,
+            0.8389743972418603
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.3505373242088706,
+            -0.047646589859623646
+          ],
+          [
+            -0.04764658985962354,
+            0.35053732420887057
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "p_out": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "gate_su2_real": [
+          [
+            0.8343547002662818,
+            -0.47855076782736755
+          ],
+          [
+            0.4785507678273677,
+            0.8343547002662816
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.17517786775778768,
+            0.21012879717743488
+          ],
+          [
+            0.21012879717743485,
+            -0.17517786775778754
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 2,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "p_out": [
+          1.306887,
+          0.902385,
+          -0.178025
+        ],
+        "gate_su2_real": [
+          [
+            0.9851691181349899,
+            0.1284582035878008
+          ],
+          [
+            -0.1284582035878008,
+            0.9851691181349898
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.06347072987375484,
+            -0.09440214538565597
+          ],
+          [
+            -0.09440214538565596,
+            0.06347072987375482
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "three_simplex_fan__dense_loop__preserving",
+    "triangulation_name": "three_simplex_fan",
+    "configuration_name": "dense_loop",
+    "momentum_mode": "preserving",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "three_simplex_fan__dense_loop__preserving",
+      "triangulation_name": "three_simplex_fan",
+      "configuration_name": "dense_loop",
+      "momentum_mode": "preserving",
+      "is_closed_loop": true,
+      "num_gates": 5,
+      "unique_gates_1e4": 5,
+      "mean_pairwise_frob_dist": 0.7701181853780916,
+      "mean_commutator_norm": 0.2799096954530551,
+      "max_commutator_norm": 0.6596436114649875,
+      "loop_holonomy_deviation_from_I": 0.925627723396915,
+      "final_prob_0": 0.618455921127499,
+      "final_prob_1": 0.38154407887250147,
+      "total_momentum_shift": 0.0
+    },
+    "total_unitary_real": [
+      [
+        0.7858033294197613,
+        -0.3834666203801244
+      ],
+      [
+        0.38346662038012436,
+        0.7858033294197615
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.031129545456318682,
+        -0.4842493468521638
+      ],
+      [
+        -0.48424934685216364,
+        0.03112954545631864
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.865587030532407,
+            -0.3215087577189943
+          ],
+          [
+            0.32150875771899434,
+            0.8655870305324068
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.36436670952111117,
+            -0.12094673322102321
+          ],
+          [
+            -0.12094673322102317,
+            0.3643667095211111
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.8749845863429995,
+            -0.40305972398793066
+          ],
+          [
+            0.4030597239879306,
+            0.8749845863429996
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.08999352040893493,
+            0.25267765798611846
+          ],
+          [
+            0.25267765798611846,
+            -0.08999352040893496
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 2,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9802430085586038,
+            -0.0793041786282394
+          ],
+          [
+            0.07930417862823949,
+            0.9802430085586032
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.1811352460222239,
+            0.004951168806098053
+          ],
+          [
+            0.0049511688060978895,
+            -0.1811352460222238
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          6
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9480471422030509,
+            0.12892111533469852
+          ],
+          [
+            -0.1289211153346985,
+            0.9480471422030511
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11614174579577552,
+            -0.2666403140280839
+          ],
+          [
+            -0.2666403140280838,
+            -0.11614174579577555
+          ]
+        ]
+      },
+      {
+        "step_idx": 4,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9611606189890952,
+            0.17937984349519803
+          ],
+          [
+            -0.17937984349519787,
+            0.9611606189890948
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.19926059434991628,
+            0.06548550825530994
+          ],
+          [
+            0.06548550825530985,
+            -0.1992605943499162
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "three_simplex_fan__dense_loop__changing",
+    "triangulation_name": "three_simplex_fan",
+    "configuration_name": "dense_loop",
+    "momentum_mode": "changing",
+    "is_closed_loop": true,
+    "metrics": {
+      "circuit_id": "three_simplex_fan__dense_loop__changing",
+      "triangulation_name": "three_simplex_fan",
+      "configuration_name": "dense_loop",
+      "momentum_mode": "changing",
+      "is_closed_loop": true,
+      "num_gates": 5,
+      "unique_gates_1e4": 5,
+      "mean_pairwise_frob_dist": 1.0151174941121888,
+      "mean_commutator_norm": 0.43072679150172266,
+      "max_commutator_norm": 0.7693403960542549,
+      "loop_holonomy_deviation_from_I": 1.0467702693861198,
+      "final_prob_0": 0.5686196779933086,
+      "final_prob_1": 0.43138032200669146,
+      "total_momentum_shift": 1.076535222294654
+    },
+    "total_unitary_real": [
+      [
+        0.7260680007823276,
+        -0.23865908247790668
+      ],
+      [
+        0.23865908247790663,
+        0.7260680007823275
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.20358029431470676,
+        -0.611900452980299
+      ],
+      [
+        -0.611900452980299,
+        0.20358029431470676
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "gate_su2_real": [
+          [
+            0.8389743972418602,
+            -0.41349165358431517
+          ],
+          [
+            0.41349165358431517,
+            0.8389743972418603
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.3505373242088706,
+            -0.047646589859623646
+          ],
+          [
+            -0.04764658985962354,
+            0.35053732420887057
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "p_out": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "gate_su2_real": [
+          [
+            0.8343547002662818,
+            -0.47855076782736755
+          ],
+          [
+            0.4785507678273677,
+            0.8343547002662816
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.17517786775778768,
+            0.21012879717743488
+          ],
+          [
+            0.21012879717743485,
+            -0.17517786775778754
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 2,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "p_out": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "gate_su2_real": [
+          [
+            0.9540670240260392,
+            -0.24349338192282266
+          ],
+          [
+            0.24349338192282244,
+            0.9540670240260393
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11007719933695906,
+            0.13546252918063817
+          ],
+          [
+            0.13546252918063797,
+            -0.11007719933695909
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          6
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "p_out": [
+          2.188678,
+          0.712156,
+          0.515421
+        ],
+        "gate_su2_real": [
+          [
+            0.7707652312062216,
+            0.43619563391507155
+          ],
+          [
+            -0.43619563391507155,
+            0.7707652312062218
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.24102749172114837,
+            -0.3969383775243466
+          ],
+          [
+            -0.3969383775243465,
+            -0.24102749172114832
+          ]
+        ]
+      },
+      {
+        "step_idx": 4,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": true,
+        "momentum_mode": "changing",
+        "p_in": [
+          2.188678,
+          0.712156,
+          0.515421
+        ],
+        "p_out": [
+          2.045624,
+          0.712156,
+          0.181627
+        ],
+        "gate_su2_real": [
+          [
+            0.9307350576557474,
+            0.2635018885822195
+          ],
+          [
+            -0.26350188858221957,
+            0.9307350576557478
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.24878556888037456,
+            -0.04903822877127987
+          ],
+          [
+            -0.04903822877127979,
+            -0.2487855688803747
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "three_simplex_fan__dense_open_chain__preserving",
+    "triangulation_name": "three_simplex_fan",
+    "configuration_name": "dense_open_chain",
+    "momentum_mode": "preserving",
+    "is_closed_loop": false,
+    "metrics": {
+      "circuit_id": "three_simplex_fan__dense_open_chain__preserving",
+      "triangulation_name": "three_simplex_fan",
+      "configuration_name": "dense_open_chain",
+      "momentum_mode": "preserving",
+      "is_closed_loop": false,
+      "num_gates": 4,
+      "unique_gates_1e4": 4,
+      "mean_pairwise_frob_dist": 0.8066354770574929,
+      "mean_commutator_norm": 0.3428019245762472,
+      "max_commutator_norm": 0.6596436114649875,
+      "loop_holonomy_deviation_from_I": 1.1856089982300482,
+      "final_prob_0": 0.4362215124672355,
+      "final_prob_1": 0.5637784875327646,
+      "total_momentum_shift": 0.0
+    },
+    "total_unitary_real": [
+      [
+        0.6485828258289854,
+        -0.6039835710168959
+      ],
+      [
+        0.6039835710168959,
+        0.6485828258289854
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.12474706612551437,
+        -0.44607435868299217
+      ],
+      [
+        -0.44607435868299217,
+        0.12474706612551434
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.865587030532407,
+            -0.3215087577189943
+          ],
+          [
+            0.32150875771899434,
+            0.8655870305324068
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.36436670952111117,
+            -0.12094673322102321
+          ],
+          [
+            -0.12094673322102317,
+            0.3643667095211111
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.8749845863429995,
+            -0.40305972398793066
+          ],
+          [
+            0.4030597239879306,
+            0.8749845863429996
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.08999352040893493,
+            0.25267765798611846
+          ],
+          [
+            0.25267765798611846,
+            -0.08999352040893496
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 2,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9802430085586038,
+            -0.0793041786282394
+          ],
+          [
+            0.07930417862823949,
+            0.9802430085586032
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.1811352460222239,
+            0.004951168806098053
+          ],
+          [
+            0.0049511688060978895,
+            -0.1811352460222238
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          6
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "preserving",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "gate_su2_real": [
+          [
+            0.9480471422030509,
+            0.12892111533469852
+          ],
+          [
+            -0.1289211153346985,
+            0.9480471422030511
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11614174579577552,
+            -0.2666403140280839
+          ],
+          [
+            -0.2666403140280838,
+            -0.11614174579577555
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "circuit_id": "three_simplex_fan__dense_open_chain__changing",
+    "triangulation_name": "three_simplex_fan",
+    "configuration_name": "dense_open_chain",
+    "momentum_mode": "changing",
+    "is_closed_loop": false,
+    "metrics": {
+      "circuit_id": "three_simplex_fan__dense_open_chain__changing",
+      "triangulation_name": "three_simplex_fan",
+      "configuration_name": "dense_open_chain",
+      "momentum_mode": "changing",
+      "is_closed_loop": false,
+      "num_gates": 4,
+      "unique_gates_1e4": 4,
+      "mean_pairwise_frob_dist": 1.0597558178992517,
+      "mean_commutator_norm": 0.5042948898332121,
+      "max_commutator_norm": 0.7693403960542549,
+      "loop_holonomy_deviation_from_I": 1.277108454792334,
+      "final_prob_0": 0.3896359548161728,
+      "final_prob_1": 0.6103640451838271,
+      "total_momentum_shift": 1.4132706617138135
+    },
+    "total_unitary_real": [
+      [
+        0.5922484986744844,
+        -0.5756638836741936
+      ],
+      [
+        0.5756638836741935,
+        0.5922484986744846
+      ]
+    ],
+    "total_unitary_imag": [
+      [
+        -0.19717421391752074,
+        -0.5281809710856419
+      ],
+      [
+        -0.528180971085642,
+        0.1971742139175209
+      ]
+    ],
+    "steps": [
+      {
+        "step_idx": 0,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          2
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.4,
+          0.35,
+          -0.6
+        ],
+        "p_out": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "gate_su2_real": [
+          [
+            0.8389743972418602,
+            -0.41349165358431517
+          ],
+          [
+            0.41349165358431517,
+            0.8389743972418603
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            -0.3505373242088706,
+            -0.047646589859623646
+          ],
+          [
+            -0.04764658985962354,
+            0.35053732420887057
+          ]
+        ]
+      },
+      {
+        "step_idx": 1,
+        "simplex_id": 1,
+        "hinge": [
+          0,
+          1,
+          3
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.685084,
+          0.35,
+          0.065197
+        ],
+        "p_out": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "gate_su2_real": [
+          [
+            0.8343547002662818,
+            -0.47855076782736755
+          ],
+          [
+            0.4785507678273677,
+            0.8343547002662816
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.17517786775778768,
+            0.21012879717743488
+          ],
+          [
+            0.21012879717743485,
+            -0.17517786775778754
+          ]
+        ]
+      },
+      {
+        "step_idx": 2,
+        "simplex_id": 2,
+        "hinge": [
+          0,
+          1,
+          4
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.352394,
+          0.765863,
+          0.231542
+        ],
+        "p_out": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "gate_su2_real": [
+          [
+            0.9540670240260392,
+            -0.24349338192282266
+          ],
+          [
+            0.24349338192282244,
+            0.9540670240260393
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.11007719933695906,
+            0.13546252918063817
+          ],
+          [
+            0.13546252918063797,
+            -0.11007719933695909
+          ]
+        ]
+      },
+      {
+        "step_idx": 3,
+        "simplex_id": 0,
+        "hinge": [
+          0,
+          1,
+          6
+        ],
+        "is_loop_closure": false,
+        "momentum_mode": "changing",
+        "p_in": [
+          1.452135,
+          0.466641,
+          1.129208
+        ],
+        "p_out": [
+          2.188678,
+          0.712156,
+          0.515421
+        ],
+        "gate_su2_real": [
+          [
+            0.7707652312062216,
+            0.43619563391507155
+          ],
+          [
+            -0.43619563391507155,
+            0.7707652312062218
+          ]
+        ],
+        "gate_su2_imag": [
+          [
+            0.24102749172114837,
+            -0.3969383775243466
+          ],
+          [
+            -0.3969383775243465,
+            -0.24102749172114832
+          ]
+        ]
+      }
+    ]
+  }
+]
