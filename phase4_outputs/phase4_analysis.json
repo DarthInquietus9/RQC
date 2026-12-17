@@ -1,0 +1,94 @@
+{
+  "expressivity": {
+    "preserving_set": {
+      "mean_pairwise_frob": 1.491619285776863,
+      "mean_half_trace": 0.5656178476764944,
+      "std_half_trace": 0.24983555656983258,
+      "bloch_bin_coverage": 0.8125
+    },
+    "changing_set": {
+      "mean_pairwise_frob": 1.5814951201675556,
+      "mean_half_trace": 0.5100432535602827,
+      "std_half_trace": 0.27207747540236227,
+      "bloch_bin_coverage": 0.875
+    }
+  },
+  "reachability": {
+    "preserving_set": {
+      "min_err_I": 0.0,
+      "min_err_rot_x_pi": 1.084641203992754,
+      "min_err_rot_y_pi": 0.6621798593828314,
+      "min_err_rot_z_pi2": 0.09560495784061025,
+      "min_err_skew_su2": 0.2915151190155514,
+      "num_words_explored": 85.0,
+      "mean_min_target_err": 0.4267882280463494
+    },
+    "changing_set": {
+      "min_err_I": 0.0,
+      "min_err_rot_x_pi": 1.3636764129863548,
+      "min_err_rot_y_pi": 0.3742526160704719,
+      "min_err_rot_z_pi2": 0.19924008444765098,
+      "min_err_skew_su2": 0.31137749231543016,
+      "num_words_explored": 85.0,
+      "mean_min_target_err": 0.44970932116398155
+    }
+  },
+  "refinement_and_scaling": [
+    {
+      "num_simplices": 1,
+      "num_hinges": 10,
+      "num_gates": 8,
+      "expm_polar_calls": 8,
+      "circuit_depth": 8,
+      "unitarity_err": 1.2015005255018627e-15,
+      "det_drift": 2.220446049250313e-16,
+      "chain_drift_500": 7.629419586647224e-14,
+      "mom_sensitivity_fro": 0.21903417658953447,
+      "rot_sensitivity_fro": 0.7114504403771611,
+      "boost_sensitivity_fro": 0.5302657747312486,
+      "build_and_run_ms": 11.40079999822774
+    },
+    {
+      "num_simplices": 2,
+      "num_hinges": 16,
+      "num_gates": 8,
+      "expm_polar_calls": 8,
+      "circuit_depth": 8,
+      "unitarity_err": 1.0481783931497428e-15,
+      "det_drift": 2.2247786310271853e-16,
+      "chain_drift_500": 5.981772807265215e-14,
+      "mom_sensitivity_fro": 0.21903417658953447,
+      "rot_sensitivity_fro": 0.7114504403771611,
+      "boost_sensitivity_fro": 0.5302657747312486,
+      "build_and_run_ms": 13.264400000480236
+    },
+    {
+      "num_simplices": 3,
+      "num_hinges": 22,
+      "num_gates": 8,
+      "expm_polar_calls": 8,
+      "circuit_depth": 8,
+      "unitarity_err": 7.029367314748253e-16,
+      "det_drift": 2.237726045655905e-16,
+      "chain_drift_500": 5.99462080303057e-14,
+      "mom_sensitivity_fro": 0.21903417658953447,
+      "rot_sensitivity_fro": 0.7114504403771611,
+      "boost_sensitivity_fro": 0.5302657747312486,
+      "build_and_run_ms": 10.878900000534486
+    },
+    {
+      "num_simplices": 4,
+      "num_hinges": 28,
+      "num_gates": 8,
+      "expm_polar_calls": 8,
+      "circuit_depth": 8,
+      "unitarity_err": 7.209454770318047e-16,
+      "det_drift": 2.2887833992611187e-16,
+      "chain_drift_500": 9.007209126065732e-14,
+      "mom_sensitivity_fro": 0.21903417658953447,
+      "rot_sensitivity_fro": 0.7114504403771611,
+      "boost_sensitivity_fro": 0.5302657747312486,
+      "build_and_run_ms": 9.145399999397341
+    }
+  ]
+}
